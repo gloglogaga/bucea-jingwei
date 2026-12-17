@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>云筑测绘 · 全站仪虚拟仿真实训平台</title>
+  <meta name="description" content="北京建筑大学测绘与城市空间信息学院 · 全站仪虚拟仿真实训平台：三维全景校园、全站仪认知讲解、实操步骤训练与动态测量仿真。" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#/home" aria-label="云筑测绘首页">
+        <span class="brand-logo">
+          <svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#2dd4bf"/>
+              </linearGradient>
+            </defs>
+            <path d="M24 4 42 14v20L24 44 6 34V14z" fill="none" stroke="url(#lg1)" stroke-width="2.6" stroke-linejoin="round"/>
+            <circle cx="24" cy="24" r="6.5" fill="none" stroke="#fbbf24" stroke-width="2.4"/>
+            <path d="M24 10v8M24 30v8M10 24h8M30 24h8" stroke="#fbbf24" stroke-width="2.2" stroke-linecap="round"/>
+            <circle cx="24" cy="24" r="1.8" fill="#fbbf24"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>云筑测绘</strong>
+          <small>全站仪虚拟仿真实训平台</small>
+        </span>
+      </a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#/home" data-route="home">首页</a>
+        <a href="#/campus" data-route="campus">校园测绘</a>
+        <a href="#/instrument" data-route="instrument">全站仪认知</a>
+        <a href="#/steps" data-route="steps">实操训练</a>
+        <a href="#/quiz" data-route="quiz">知识自测</a>
+        <a href="#/about" data-route="about">关于项目</a>
+      </nav>
+      <div class="top-actions">
+        <button class="icon-btn" id="btnMute" title="语音讲解开关" aria-label="语音讲解开关">
+          <span class="ico-sound">🔊</span><span class="lbl">语音开</span>
+        </button>
+        <button class="icon-btn mobile-menu-btn" id="btnMenu" title="菜单" aria-label="菜单">☰</button>
+      </div>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <footer class="app-footer">
+      <div class="footer-inner">
+        <div>
+          <strong>云筑测绘 · 全站仪虚拟仿真实训平台</strong>
+          <span class="sep">|</span>
+          <span>北京建筑大学 测绘与城市空间信息学院</span>
+        </div>
+        <div class="footer-meta">
+          <span>第十四届“鲁班杯”大学生创新竞赛 · 科技发明制作 · 数理组</span>
+          <span class="sep">|</span>
+          <span>纯软件仿真 · 离线可用</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 全局语音讲解条 -->
+    <div id="narrator" class="narrator" data-state="idle">
+      <div class="narrator-avatar" id="narAvatar">讲</div>
+      <div class="narrator-main">
+        <div class="narrator-meta">
+          <span class="nar-name" id="narName">讲解员</span>
+          <span class="nar-role" id="narRole">语音讲解</span>
+          <span class="nar-status" id="narStatus">待机</span>
+        </div>
+        <div class="narrator-text" id="narText"></div>
+        <div class="narrator-progress"><i></i></div>
+      </div>
+      <div class="narrator-ctrl">
+        <button id="narToggle" class="nar-btn" title="播放/暂停">▶</button>
+        <button id="narClose" class="nar-btn ghost" title="关闭">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/vendor/three.min.js"></script>
+  <script src="js/vendor/OrbitControls.js"></script>
+
+  <script src="js/data/appData.js"></script>
+  <script src="js/data/instrumentData.js"></script>
+  <script src="js/data/stepsData.js"></script>
+  <script src="js/data/panoramaData.js"></script>
+  <script src="js/data/campusData.js"></script>
+
+  <script src="js/core/utils.js"></script>
+  <script src="js/core/geo.js"></script>
+  <script src="js/core/store.js"></script>
+  <script src="js/core/audio.js"></script>
+
+  <script src="js/modules/home.js"></script>
+  <script src="js/modules/panorama.js"></script>
+  <script src="js/modules/campus3d.js"></script>
+  <script src="js/modules/instrument.js"></script>
+  <script src="js/modules/steps.js"></script>
+  <script src="js/modules/quiz.js"></script>
+  <script src="js/modules/about.js"></script>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

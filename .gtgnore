@@ -1,0 +1,14 @@
+# 依赖与构建产物
+desktop/node_modules/
+desktop/dist/
+desktop/*.zip
+build/
+
+# 临时与日志
+tools/*.log
+ppt/assets/
+*.tmp
+~$*.pptx
+Thumbs.db
+.DS_Store
+__pycache__/

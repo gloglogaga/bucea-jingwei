@@ -1,0 +1,4 @@
+tracked files: 120
+buckets: 28
+  bucket 1 push try 1 failed: fatal: unable to access 'https://github.com/gloglogaga/yunzhu-cehui.git/': Recv failure: Connection was reset
+  bucket 1 push try 2 failed: fatal: unable to access 'https://github.com/gloglogaga/yunzhu-cehui.git/': Failed to connect to github.com:443 after 21127 ms: Could not connect to server
