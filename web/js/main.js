@@ -65,7 +65,7 @@
       console.error('[route] mount error', e);
       viewEl.innerHTML = '<div class="panel" style="padding:40px;text-align:center">页面初始化出错：' + (e && e.message ? e.message : e) + '</div>';
     }
-    document.title = routes[name].title + ' · 云筑测绘 全站仪虚拟仿真实训平台';
+    document.title = routes[name].title + ' · BUCEA-经纬 · 测绘仪器虚拟仿真实训平台';
     setActiveNav(name);
     navEl.classList.remove('open');
   }

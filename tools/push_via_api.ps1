@@ -2,7 +2,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
-$owner = 'gloglogaga'; $repo = 'yunzhu-cehui'
+$owner = 'gloglogaga'; $repo = 'bucea-jingwei'
 $tok = $null
 $tokFile = Join-Path $env:TEMP 'gh_tok.txt'
 if (Test-Path $tokFile) { $tok = ([IO.File]::ReadAllText($tokFile)).Trim() }
@@ -55,7 +55,7 @@ $treeJson = [Text.Encoding]::UTF8.GetString([Text.Encoding]::UTF8.GetBytes($tree
 $treeJson = ($treeJson -replace '[\u0080-\uFFFF]', { param($m) '\u{0:x4}' -f [int][char]$m.Value })
 $treeRes = Invoke-GH 'POST' "$api/git/trees" $treeJson
 Write-Host "tree: $($treeRes.sha)"
-$msg = '云筑测绘 v1.0：全站仪虚拟仿真实训平台（三维校园/全景/22部件/10步实操/自测/56条克隆语音/离线端/路演PPT）'
+$msg = 'BUCEA-经纬 v1.0：测绘仪器虚拟仿真实训平台（三维校园/全景/22部件/10步实操/自测/56条克隆语音/离线端/路演PPT）'
 $parents = @()
 try { $head = Invoke-GH 'GET' "$api/git/ref/heads/main" $null; if ($head.object.sha) { $parents = @($head.object.sha); Write-Host "parent: $($head.object.sha)" } } catch { Write-Host 'no parent (first commit)' }
 $commitBody = (@{ message = $msg; tree = $treeRes.sha; parents = $parents } | ConvertTo-Json -Compress)

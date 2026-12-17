@@ -1,5 +1,5 @@
 /* ============================================================
- * 云筑测绘 · 离线桌面端入口（Electron）
+ * BUCEA-经纬 · 离线桌面端入口（Electron）
  * 直接加载 ../web 目录下的静态网页，无需网络、无需安装服务器
  * ============================================================ */
 const { app, BrowserWindow, Menu, shell, dialog } = require('electron');
@@ -18,7 +18,7 @@ function createWindow() {
     minWidth: 1100,
     minHeight: 700,
     backgroundColor: '#070d18',
-    title: '云筑测绘 · 全站仪虚拟仿真实训平台',
+    title: 'BUCEA-经纬 · 测绘仪器虚拟仿真实训平台',
     autoHideMenuBar: true,
     show: false,
     webPreferences: {

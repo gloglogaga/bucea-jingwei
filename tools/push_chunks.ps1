@@ -47,6 +47,6 @@ $out = ("protocol=https`nhost=github.com`n`n" | git -c credential.helper=manager
 $tok = ($out | Where-Object { $_ -like 'password=*' }) -replace '^password=',''
 $h = @{ Authorization = "Bearer $tok"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28' }
 $body = (@{ sha = $sha; force = $true } | ConvertTo-Json -Compress)
-$r = Invoke-RestMethod -Method Patch -Uri 'https://api.github.com/repos/gloglogaga/yunzhu-cehui/git/refs/heads/main' -Headers $h -ContentType 'application/json' -Body $body -TimeoutSec 40
+$r = Invoke-RestMethod -Method Patch -Uri 'https://api.github.com/repos/gloglogaga/bucea-jingwei/git/refs/heads/main' -Headers $h -ContentType 'application/json' -Body $body -TimeoutSec 40
 Write-Host "main -> $($r.object.sha)"
 Write-Host 'ALL_DONE'

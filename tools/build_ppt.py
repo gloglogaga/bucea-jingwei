@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
 """
-云筑测绘 · 路演 PPT 生成脚本（16:9，深空蓝图主题）
+BUCEA-经纬 · 路演 PPT 生成脚本（16:9，深空蓝图主题）
 用法: python tools/build_ppt.py
 输入: docs/screenshots/*.png、web/assets/panorama/*.jpg、references/*.jpg
-输出: ppt/云筑测绘_路演PPT.pptx
+输出: ppt/BUCEA-经纬_路演PPT.pptx
 """
 import os
 from PIL import Image, ImageDraw, ImageFilter
@@ -19,7 +19,7 @@ SHOT = os.path.join(ROOT, 'docs', 'screenshots')
 PANO = os.path.join(ROOT, 'web', 'assets', 'panorama')
 REFS = os.path.join(ROOT, 'references')
 TMP = os.path.join(ROOT, 'ppt', 'assets')
-OUT = os.path.join(ROOT, 'ppt', '云筑测绘_路演PPT.pptx')
+OUT = os.path.join(ROOT, 'ppt', 'BUCEA-经纬_路演PPT.pptx')
 os.makedirs(TMP, exist_ok=True)
 
 W, H = 13.333, 7.5
@@ -131,7 +131,7 @@ def new_slide(bg=BG, grid=True, page=None, total=14):
             ln = s.shapes.add_connector(1, Inches(0), Inches(y), Inches(W), Inches(y))
             ln.line.color.rgb = rgb('#0F2138'); ln.line.width = Pt(0.5); y += step
     if page is not None:
-        add_text(s, 0.7, 7.03, 6.0, 0.28, '云筑测绘 · 全站仪虚拟仿真实训平台', 9, MUTED)
+        add_text(s, 0.7, 7.03, 6.0, 0.28, 'BUCEA-经纬 · 测绘仪器虚拟仿真实训平台', 9, MUTED)
         add_text(s, 10.9, 7.03, 1.73, 0.28, '%02d / %02d' % (page, total), 9.5, MUTED, align=PP_ALIGN.RIGHT, font=MONO)
     return s
 
@@ -240,8 +240,8 @@ bgp = make_cover_bg()
 add_pic(s, bgp, 0, 0, W, H)
 add_rect(s, 0.8, 1.05, 5.2, 0.36, fill='#1A2233', line='#C99A2E', radius=0.5, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
 add_text(s, 0.8, 1.075, 5.2, 0.32, '第十四届“鲁班杯” · 主体赛 · 科技发明制作 · 数理组', 10.5, '#FCD34D', bold=True, align=PP_ALIGN.CENTER)
-add_text(s, 0.78, 1.68, 7.4, 1.25, '云筑测绘', 68, '#FFFFFF', bold=True)
-add_text(s, 0.82, 2.95, 7.4, 0.7, '全站仪虚拟仿真实训平台', 33, '#7DD3FC', bold=True)
+add_text(s, 0.78, 1.68, 7.4, 1.25, 'BUCEA-经纬', 68, '#FFFFFF', bold=True)
+add_text(s, 0.82, 2.95, 7.4, 0.7, '测绘仪器虚拟仿真实训平台', 33, '#7DD3FC', bold=True)
 add_rect(s, 0.84, 3.86, 1.5, 0.05, fill=CYAN)
 add_rect(s, 2.34, 3.86, 0.5, 0.05, fill=TEAL)
 add_text(s, 0.82, 4.06, 6.8, 0.5, '足不出户，练会全站仪', 21, TEXT2, bold=True)
@@ -258,7 +258,7 @@ for i, (n, t) in enumerate(stats):
     add_rect(s, x, 5.45, 2.24, 0.78, fill='#0A1526', line='#27476F', radius=0.12, shape=MSO_SHAPE.ROUNDED_RECTANGLE)
     add_text(s, x + 0.14, 5.5, 0.9, 0.68, n, 25, '#7DD3FC', bold=True, font=MONO, anchor=MSO_ANCHOR.MIDDLE)
     add_text(s, x + 0.86, 5.5, 1.32, 0.68, t, 10.5, TEXT2, anchor=MSO_ANCHOR.MIDDLE)
-add_notes(s, '各位评委老师好。我们的项目叫「云筑测绘——全站仪虚拟仿真实训平台」。一句话概括：把北京建筑大学大兴校区和一台标准全站仪装进浏览器，让测绘外业实习不再看天吃饭。接下来用五分钟介绍痛点、方案、演示和前景。')
+add_notes(s, '各位评委老师好。我们的项目叫「BUCEA-经纬——测绘仪器虚拟仿真实训平台」。一句话概括：把北京建筑大学大兴校区和一台标准全站仪装进浏览器，让测绘外业实习不再看天吃饭。接下来用五分钟介绍痛点、方案、演示和前景。')
 
 # =========================================================== S2 痛点
 s = new_slide(page=2, total=TOTAL)
@@ -281,7 +281,7 @@ add_notes(s, '先说痛点。第一，天气窗口窄，北京秋冬雨雪多，
 
 # =========================================================== S3 方案总览
 s = new_slide(page=3, total=TOTAL)
-slide_title(s, '02 · 解决方案', '云筑测绘：把大兴校区和标准全站仪装进浏览器', '一套“场景 → 仪器 → 操作 → 自测”的完整实训链路，在线网页与离线桌面端双端可用。')
+slide_title(s, '02 · 解决方案', 'BUCEA-经纬：把大兴校区和标准全站仪装进浏览器', '一套“场景 → 仪器 → 操作 → 自测”的完整实训链路，在线网页与离线桌面端双端可用。')
 mods = [
     ('01', '校园测绘 · 三维全景', '大兴校区三维仿真场景 + 4 处 360° 全景；10 个测试点架站、照准、测量与坐标检核。', '#38BDF8', '校园 · 测量'),
     ('02', '全站仪认知 · 部件讲解', '标准全站仪三维模型近距离查看，22 个部件点击即讲：文字 + 克隆音色语音同步。', '#B48CF2', '仪器 · 认知'),
@@ -525,13 +525,13 @@ add_notes(s, '目前v1.0已经完成三维校园、全景、全站仪、十步�
 # =========================================================== S14 结尾
 s = new_slide(bg=BG, grid=False)
 add_pic(s, make_end_bg(), 0, 0, W, H)
-add_text(s, 0.85, 2.15, 11.6, 0.5, '云筑测绘 · 全站仪虚拟仿真实训平台', 16, '#7DD3FC', bold=True)
+add_text(s, 0.85, 2.15, 11.6, 0.5, 'BUCEA-经纬 · 测绘仪器虚拟仿真实训平台', 16, '#7DD3FC', bold=True)
 add_text(s, 0.82, 2.72, 11.6, 1.2, '让测绘实训不再看天吃饭', 50, '#FFFFFF', bold=True)
 add_rect(s, 0.86, 4.12, 1.6, 0.06, fill=CYAN)
 add_rect(s, 2.46, 4.12, 0.5, 0.06, fill=TEAL)
 add_text(s, 0.85, 4.38, 11.0, 0.5, '谢谢聆听  敬请各位评委老师批评指正', 20, TEXT2)
-add_text(s, 0.85, 6.25, 11.6, 0.4, [[('开源地址  ', {'color': MUTED}), ('github.com/gloglogaga/yunzhu-cehui', {'color': '#7DD3FC', 'font': MONO, 'bold': True}), ('      |     北京建筑大学 测绘与城市空间信息学院', {'color': MUTED})]], 12)
-add_notes(s, '我们的汇报到这里，谢谢各位老师。云筑测绘，让测绘实训不再看天吃饭。')
+add_text(s, 0.85, 6.25, 11.6, 0.4, [[('开源地址  ', {'color': MUTED}), ('github.com/gloglogaga/bucea-jingwei', {'color': '#7DD3FC', 'font': MONO, 'bold': True}), ('      |     北京建筑大学 测绘与城市空间信息学院', {'color': MUTED})]], 12)
+add_notes(s, '我们的汇报到这里，谢谢各位老师。BUCEA-经纬，让测绘实训不再看天吃饭。')
 
 prs.save(OUT)
 print('SAVED', OUT, 'slides=', len(prs.slides))

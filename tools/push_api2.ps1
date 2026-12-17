@@ -3,7 +3,7 @@ param([int]$Chunk = 200)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
-$owner = 'gloglogaga'; $repo = 'yunzhu-cehui'
+$owner = 'gloglogaga'; $repo = 'bucea-jingwei'
 $api = "https://api.github.com/repos/$owner/$repo"
 $tok = ([IO.File]::ReadAllText((Join-Path $env:TEMP 'gh_tok.txt'))).Trim()
 $H = @{ Authorization = "Bearer $tok"; Accept = 'application/vnd.github+json'; 'X-GitHub-Api-Version' = '2022-11-28' }
@@ -54,7 +54,7 @@ $tree = Call 'POST' "$api/git/trees" $treeJson
 Write-Host "tree=$($tree.sha)"
 $parents = @()
 try { $head = Call 'GET' "$api/git/ref/heads/main" $null; if ($head.object.sha) { $parents = @($head.object.sha) } } catch {}
-$msg = '云筑测绘 v1.0：全站仪虚拟仿真实训平台（三维校园/全景/22部件/10步实操/自测/56条克隆语音/离线端/路演PPT、研究报告）'
+$msg = 'BUCEA-经纬 v1.0：测绘仪器虚拟仿真实训平台（三维校园/全景/22部件/10步实操/自测/56条克隆语音/离线端/路演PPT、研究报告）'
 $commit = Call 'POST' "$api/git/commits" (Esc (ConvertTo-Json -InputObject @{ message = $msg; tree = $tree.sha; parents = $parents } -Compress))
 Write-Host "commit=$($commit.sha)"
 $ref = Call 'PATCH' "$api/git/refs/heads/main" (ConvertTo-Json -InputObject @{ sha = $commit.sha; force = $true } -Compress)

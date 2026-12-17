@@ -26,7 +26,7 @@ YZ.views.home = (function () {
             <span class="chip blue">纯软件仿真</span>
             <span class="chip green">在线 + 离线双端</span>
           </div>
-          <h1>云筑测绘<br/><em>全站仪虚拟仿真实训平台</em></h1>
+          <h1>BUCEA-经纬<br/><em>测绘仪器虚拟仿真实训平台</em></h1>
           <p class="hero-lead">下雨、雾霾、场地受限，外业实习就练不了？我们把北京建筑大学大兴校区搬进浏览器：三维全景校园、可点击的全站仪、分步实操讲解与动态测量仿真，让学生不出门也能把仪器“摸熟、练会”。</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/campus">进入三维校园测绘 →</a>
@@ -133,7 +133,7 @@ YZ.views.home = (function () {
       YZ.audio.speak({
         src: 'assets/audio/intro.mp3',
         voice: 'herta',
-        text: '欢迎来到云筑测绘，全站仪虚拟仿真实训平台。我是大黑塔，今天就由我带你逛逛咱们北建大的仿真校园，一起把全站仪练明白。'
+        text: '欢迎来到BUCEA-经纬，测绘仪器虚拟仿真实训平台。我是大黑塔，今天就由我带你逛逛咱们北建大的仿真校园，一起把全站仪练明白。'
       });
     });
   }

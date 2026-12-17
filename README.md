@@ -1,4 +1,4 @@
-# 云筑测绘 · 全站仪虚拟仿真实训平台
+# BUCEA-经纬 · 测绘仪器虚拟仿真实训平台
 
 > 第十四届“鲁班杯”大学生创新竞赛 · 测绘学院院赛 · 主体赛 — 科技发明制作 — 数理组
 > 北京建筑大学 测绘与城市空间信息学院
@@ -22,7 +22,7 @@
 ## 二、快速开始
 
 ### 在线访问
-GitHub Pages：<https://gloglogaga.github.io/yunzhu-cehui/>
+GitHub Pages：<https://gloglogaga.github.io/bucea-jingwei/>
 
 ### 本地运行（网页）
 ```powershell
@@ -38,7 +38,7 @@ cd desktop
 npm install      # 已安装 node_modules 时跳过
 npm start        # 开发运行
 ```
-或直接双击 `desktop\dist\云筑测绘-win32-x64\云筑测绘.exe`（若已打包）。
+或直接双击 `desktop\dist\BUCEA-经纬-win32-x64\BUCEA-经纬.exe`（若已打包）。
 
 ## 三、工程结构（小功能分块，便于维护与二次开发）
 
@@ -69,7 +69,7 @@ LUBANBEI_Project/
 │     ├─ audio/               # 56 条本地 MP3 讲解（intro / parts / steps / pano / tips）
 │     └─ img/refs/            # 实景参考图
 ├─ desktop/                   # Electron 离线封装（main.js 加载 ../web/index.html）
-├─ ppt/                       # 路演 PPT（云筑测绘_路演PPT.pptx）
+├─ ppt/                       # 路演 PPT（BUCEA-经纬_路演PPT.pptx）
 ├─ docs/                      # 研究报告、界面截图
 ├─ references/                # 校园公开资料参考图
 └─ tools/                     # 维护脚本

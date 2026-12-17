@@ -986,7 +986,7 @@ YZ.views.campus = (function () {
       if (!ids.length) return;
       const st = cpMap[stationId], bs = cpMap[backsightId];
       const rows = [
-        ['云筑测绘 · 全站仪虚拟仿真观测手簿'],
+        ['BUCEA-经纬 · 全站仪虚拟仿真观测手簿'],
         ['测站', st.id + ' ' + st.name, 'X(N)', st.N.toFixed(3), 'Y(E)', st.E.toFixed(3), 'H', st.H.toFixed(3), '仪器高', inst.height.toFixed(3)],
         ['后视', bs.id + ' ' + bs.name, '后视方位角', util.fmtDMS(geo.azim(bs.E - st.E, bs.N - st.N) * 180 / Math.PI, 1), '棱镜高', inst.prismHeight.toFixed(3)],
         ['导出时间', new Date().toLocaleString()],
@@ -997,7 +997,7 @@ YZ.views.campus = (function () {
         const r = measured[id], t = cpMap[id];
         rows.push([t.id, t.name, util.fmtDMS(r.hAngle, 1), util.fmtDMS(r.vAngle, 1), r.slope.toFixed(3), r.horiz.toFixed(3), r.dH.toFixed(3), r.N.toFixed(3), r.E.toFixed(3), r.H.toFixed(3), t.N.toFixed(3), t.E.toFixed(3), t.H.toFixed(3), (r.dN * 1000).toFixed(1), (r.dE * 1000).toFixed(1), (r.dHc * 1000).toFixed(1), (r.planarErr * 1000).toFixed(1)]);
       });
-      util.download('云筑测绘_观测手簿_' + stationId + '.csv', util.toCSV(rows), 'text/csv;charset=utf-8');
+      util.download('BUCEA-经纬_观测手簿_' + stationId + '.csv', util.toCSV(rows), 'text/csv;charset=utf-8');
       util.toast('观测手簿已导出', 'good');
     }
 

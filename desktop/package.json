@@ -1,15 +1,15 @@
 {
-  "name": "yunzhu-cehui",
-  "productName": "云筑测绘",
+  "name": "bucea-jingwei",
+  "productName": "BUCEA-经纬",
   "version": "1.0.0",
-  "description": "云筑测绘 · 全站仪虚拟仿真实训平台（离线桌面端）",
+  "description": "BUCEA-经纬 · 测绘仪器虚拟仿真实训平台（离线桌面端）",
   "main": "main.js",
   "private": true,
   "author": "北京建筑大学 测绘与城市空间信息学院 · 鲁班杯数理组项目组",
   "license": "MIT",
   "scripts": {
     "start": "electron .",
-    "pack": "electron-packager . 云筑测绘 --platform=win32 --arch=x64 --out=dist --overwrite --asar --ignore=\"^/(dist|node_modules|\\.gitignore)$\""
+    "pack": "electron-packager . BUCEA-经纬 --platform=win32 --arch=x64 --out=dist --overwrite --asar --ignore=\"^/(dist|node_modules|\\.gitignore)$\""
   },
   "devDependencies": {
     "electron": "^33.2.0",

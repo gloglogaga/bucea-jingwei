@@ -19,7 +19,7 @@ for (const f of ['appData.js', 'instrumentData.js', 'stepsData.js', 'panoramaDat
 }
 const D = globalThis.YZ.data;
 const V = D.voices;
-const INTRO_TEXT = '欢迎来到云筑测绘，全站仪虚拟仿真实训平台。我是大黑塔，今天就由我带你逛逛咱们北建大的仿真校园，一起把全站仪练明白。';
+const INTRO_TEXT = '欢迎来到BUCEA-经纬，测绘仪器虚拟仿真实训平台。我是大黑塔，今天就由我带你逛逛咱们北建大的仿真校园，一起把全站仪练明白。';
 
 const items = [];
 function add(group, rel, voice, text) {
